@@ -20,6 +20,7 @@ Um exemplo claro: há a necessidade humana milenar de conservação de alimentos
 
 Porém, não basta que existam produtos que proponham-se a satisfazer necessidades humanas; faz-se necessário que eles *sejam comprados*, pois [[É somente no consumo que o produto devém efetivamente produto]]. Não basta a possibilidade abstrata de satisfação de necessidades mediante seu potencial usufruto, e sim seu usufruto concreto e a satisfação efetiva das necessidades que ele se propõe a satisfazer. 
 
+
 ---
 ### Referências
 MARX, Karl. **Grundrisse: Manuscritos e econômicos de 1857 - 1858 : Esboços da crítica da economia política**. São Paulo: Boitempo, 2021.

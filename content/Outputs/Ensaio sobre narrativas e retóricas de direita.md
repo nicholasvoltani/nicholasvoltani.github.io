@@ -9,6 +9,31 @@ up:: [[index]]
 
 related:: [[20261026 Anotações sobre retórica da direita e eleições (Alt-Right Playbook)]]
 
+> Girando e girando no vórtice crescente
+> Não escuta o falcão ao falcoeiro;
+> As coisas vão abaixo; o centro cede; 
+> Mera anarquia é solta sobre o mundo,  
+> A maré turva de sangue é solta, e em toda parte   
+> afoga-se o rito da inocência;  
+> Aos melhores falta confiança, enquanto os piores 
+> enchem-se de apaixonada intensidade.
+> 
+> Por certo, há revelações por vir;  
+> Por certo, há a Segunda Vinda por vir.  
+> Segunda Vinda! Mal saem tais palavras,
+> E a vasta imagem do *Spiritus Mundi*
+> Perturba-me a visão: alhures, na areia do deserto
+> Um vulto de leão com rosto de homem,  
+> O olhar vago e impiedoso como o sol,  
+> Move suas lentas coxas, e em seu entorno
+> Rondam sombras de iradas aves do deserto.  
+> Cai a treva outra vez, mas ora sei  
+> Que o pétreo sono de seus vinte séculos  
+> Vexou-se ao pesadelo por um berço.  
+> Que besta bruta, de hora enfim chegada,  
+> Rasteja até Belém para nascer? 
+> ([*Segunda Vinda*, W. B. Yeats (tradução adaptada)](https://escamandro.wordpress.com/2013/09/01/a-segunda-vinda-de-yeats-na-eutomia/))
+
 O papel de um "comentarista político" do século XXI não é de informar sua audiência, e sim de *entretê-la*. É por isso que é fácil se esquecer das palavras *exatas* que ele profere, e mesmo assim "gostar dele": porque é seu *tom e timbre* aquilo que perdura na memória. No máximo, flutuam seus jargões característicos e os temas gerais de que ele se encarrega de advogar — mas aí não se trata mais de algo que lhe é particular, e sim de que ele faz parte.
 
 Não é à toa, portanto, que as redes sociais foram a tempestade perfeita para a *pregação* da direita. Inerentemente meios que buscam capturar[^1] seus usuários, os quais doam voluntariamente seu tempo em troca de entretenimento; vitrines de inúmeros mundos e histórias, elas buscam mobilizar seus usuários não pela fome, mas pela gula, e não pelo mistério, mas sim pelas *respostas*.
@@ -31,7 +56,17 @@ Tudo que se vê na internet, porém, é explicitamente postado *por alguém*, po
 
 ---
 ### Referências
-- [criticism is not hate, it’s respect #commentary #criticalthinking #videoessay - oliSUNvia](https://www.youtube.com/shorts/FqXcIsAKwWU)
+[criticism is not hate, it’s respect #commentary #criticalthinking #videoessay - oliSUNvia](https://www.youtube.com/shorts/FqXcIsAKwWU)
+[O ônus do ceticismo (Carl Sagan)](https://universoracionalista.org/o-onus-do-ceticismo/)
+
+[On Bullshit (Harry Frankfurt)](https://vultureofcritique.wordpress.com/wp-content/uploads/2016/10/harry-g-frankfurt-on-bullshit-princeton-university-press-2005.pdf)
+
+[I Can Tolerate Anything Except The Outgroup (Scott Alexander — Slate Star Codex)](https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup/)
+
+[Para combater a direita, precisamos entender os seus argumentos (Matt McManus)](https://jacobin.com.br/2022/08/para-combater-a-direita-precisamos-entender-os-seus-argumentos/)
+
+[Más allá del negacionismo: el ocultamiento del cambio climático (Hugues Draelants)](https://nuso.org/articulo/321-mas-alla-del-negacionismo-ocultamiento-cambio-climatico/)
+
 
 [^1]: Pode ser útil: [Captivating algorithms: Recommender systems as traps (Nick Seaver)](https://journals.sagepub.com/doi/pdf/10.1177/1359183518820366?casa_token=tKyNZa2Dv80AAAAA:li7MdezQKgtekNa_n4Qn-jxgrDuqNhE9gaHGI2Jec_lTycJZiykQ2AFZ_8k2p8gUqbpHz_cEot-JGe4)
 [^2]: "Se você opera como se não houvessem verdades, somente opiniões; e como se opiniões não fossem sinceras, e sim meras ferramentas para serem usadas e largadas a depender de sua utilidade, então... você está operando na base de quê? **Interesse próprio. O desejo de vencer.**" ([The Alt-Right Playbook: The Card says Moops (16:19)](https://youtu.be/xMabpBvtXr4?list=PLJA_jUddXvY7v0VkYRbANnTnzkA_HMFtQ&t=979))

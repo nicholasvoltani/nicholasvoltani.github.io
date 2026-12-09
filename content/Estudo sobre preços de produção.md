@@ -42,9 +42,9 @@ $$
 \mathcal{P}_{i} &= (1+l^{\prime}_{m}) \mathbb{C}_{i} \\
 \end{align*}
 $$
-onde $\mathbb{C}_{i}$ é seu capital adiantado — que lhe aparece como seu [[Preço de Custo|preço de custo]] — e $l^{\prime}_{m}\mathbb{C}_{i}$ aparece-lhe como seu [[Lucro Esperado|lucro esperado]], i.e. o que ele espera obter como lucro a partir de seu "investimento" e dadas as condições médias de mercado. 
+onde $\mathbb{C}_{i}$ é seu capital adiantado — ~~que lhe aparece como seu [[Preço de Custo|preço de custo]]~~ **incorreto!** — e $l^{\prime}_{m}\mathbb{C}_{i}$ aparece-lhe como seu [[Lucro Esperado|lucro esperado]], i.e. o que ele espera obter como lucro a partir de seu "investimento" e dadas as condições médias de mercado. 
 
-Supondo que os capitais vendam seus produtos por seus preços de produção $\mathcal{C}_{i}$ , temos que cada capital obteria uma receita (dada por estes preços) que, menos seu preço de custo $\mathbb{C}_{i}$, lhes traria um lucro igual a seu lucro esperado:
+Supondo que os capitais vendam seus produtos por seus preços de produção $\mathcal{P}_{i}$ , temos que cada capital obteria uma receita (dada por estes preços) que, ~~menos seu preço de custo $\mathbb{C}_{i}$~~  —**$\mathbb{C}_{i}$ é capital *adiantado*** —, lhes traria um lucro igual a seu lucro esperado:
 $$
 l_{i} = l^{\prime}_{m} \mathbb{C}_{i} = \frac{\mathbb{C}_{i}}{\mathbb{C}} \cdot M
 $$
